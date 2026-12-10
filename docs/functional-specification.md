@@ -38,12 +38,11 @@
 | --- | --- | --- | --- | --- | --- |
 | FR-REV-01 | 리뷰 목록 | 카테고리별 페이지 목록, 최신순 | `GET /articles` | P1 | 미구현 |
 | FR-REV-02 | 리뷰 상세 | 본문, 첨부 이미지, 작성자, 작성일, 조회수 | `GET /articles/{id}` | P1 | 미구현 |
-| FR-REV-03 | 리뷰 작성 | 제목·본문·이미지 첨부. `canCreate`일 때만 버튼 표시 | `GET /categories/{id}/capabilities`, `POST /articles`, `/attachments` | P1 | 미구현 |
+| FR-REV-03 | 리뷰 작성 | 블로그형 자유 게시글(제목·본문·이미지 첨부, 별점 등 정형 항목 없음). `canCreate`일 때만 버튼 표시 | `GET /categories/{id}/capabilities`, `POST /articles`, `/attachments` | P1 | 미구현 |
 | FR-REV-04 | 리뷰 수정 | 작성자만 | `PUT /articles/{id}` | P1 | 미구현 |
 | FR-REV-05 | 리뷰 삭제 | 작성자·운영진 | `DELETE /articles/{id}` | P1 | 미구현 |
-| FR-REV-06 | 리뷰 전용 항목 | 별점, 리뷰 대상(상품·장소명) 등 | 미결(API 필드 없음) | P2 | 미결 |
-| FR-REV-07 | 정렬 | 최신·추천·조회순 | 확인 필요 | P2 | 미구현 |
-| FR-REV-08 | 리뷰 이동 | 운영진이 다른 카테고리로 이동 | `PUT /articles/{id}/move` | P3 | 미구현 |
+| FR-REV-06 | 정렬 | 최신·추천·조회순 | 확인 필요 | P2 | 미구현 |
+| FR-REV-07 | 리뷰 이동 | 운영진이 다른 카테고리로 이동 | `PUT /articles/{id}/move` | P3 | 미구현 |
 
 ### 참여 (ENG)
 
@@ -75,5 +74,4 @@
 ## 미결 사항
 
 - 카테고리 구성과 카테고리별 권한(운영자가 `seesaw-console`에서 결정)
-- FR-REV-06 리뷰 전용 항목을 본문 규칙으로 둘지 API를 확장할지
 - "확인 필요"로 표시한 API 경로·형식
